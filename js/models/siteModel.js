@@ -116,7 +116,7 @@ const services = [
 const plans = [
   {
     name: "Start",
-    price: "$499",
+    price: "$399",
     period: "/mes",
     description: "Perfecto para nuevos integrantes que quieren una entrada clara y comoda.",
     features: [
@@ -128,7 +128,7 @@ const plans = [
   },
   {
     name: "Power",
-    price: "$799",
+    price: "$699",
     period: "/mes",
     description: "La opcion mas equilibrada para combinar maquinas, clases y seguimiento.",
     features: [
@@ -140,7 +140,7 @@ const plans = [
   },
   {
     name: "Elite",
-    price: "$1,290",
+    price: "$1,090",
     period: "/mes",
     description: "Pensado para quienes buscan mas estructura, coaching y resultados medibles.",
     features: [
