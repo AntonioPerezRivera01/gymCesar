@@ -1,0 +1,20 @@
+<svg width="1400" height="900" viewBox="0 0 1400 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1400" height="900" fill="#10131A"/>
+  <rect width="1400" height="900" fill="url(#paint0_radial_64_4)"/>
+  <circle cx="1064" cy="210" r="208" fill="#FF6B2C" fill-opacity="0.18"/>
+  <circle cx="298" cy="742" r="224" fill="#2DD4BF" fill-opacity="0.14"/>
+  <rect x="176" y="154" width="1048" height="592" rx="42" fill="#171C27"/>
+  <path d="M560 326C560 304.765 582.994 291.269 601.661 302.075L860.284 451.075C878.952 461.882 878.952 488.826 860.284 499.632L601.661 648.632C582.994 659.439 560 645.942 560 624.708V326Z" fill="url(#paint1_linear_64_4)"/>
+  <text x="188" y="108" fill="#F5F7FB" font-family="Arial, sans-serif" font-size="74" font-weight="700">VIDEO DESTACADO DE LA COMUNIDAD</text>
+  <text x="188" y="816" fill="#C7CFDD" font-family="Arial, sans-serif" font-size="30">Espacio listo para incrustar el enlace oficial de YouTube del evento o concurso.</text>
+  <defs>
+    <radialGradient id="paint0_radial_64_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 450) rotate(90) scale(440 620)">
+      <stop stop-color="#18202C"/>
+      <stop offset="1" stop-color="#0C0F15"/>
+    </radialGradient>
+    <linearGradient id="paint1_linear_64_4" x1="560" y1="302" x2="860" y2="649" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B2C"/>
+      <stop offset="1" stop-color="#FFD27A"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,27 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0F1116"/>
+  <rect width="1600" height="900" fill="url(#paint0_linear_24_3)"/>
+  <circle cx="1347" cy="186" r="190" fill="#2DD4BF" fill-opacity="0.18"/>
+  <circle cx="297" cy="744" r="230" fill="#FF6B2C" fill-opacity="0.15"/>
+  <path d="M194 626C194 605.013 211.013 588 232 588H1368C1388.99 588 1406 605.013 1406 626V712C1406 732.987 1388.99 750 1368 750H232C211.013 750 194 732.987 194 712V626Z" fill="#141923" fill-opacity="0.85"/>
+  <path d="M406 538L567.174 340.204C579.146 325.511 602.157 329.326 608.895 347.134L684.019 545.698C692.759 568.807 723.329 573.527 738.619 554.157L920.925 323.319C935.2 305.251 963.427 307.563 974.635 327.653L1154 649H406V538Z" fill="url(#paint1_linear_24_3)"/>
+  <rect x="248" y="238" width="144" height="28" rx="14" fill="#F7F4EF" fill-opacity="0.74"/>
+  <rect x="1210" y="238" width="144" height="28" rx="14" fill="#F7F4EF" fill-opacity="0.74"/>
+  <circle cx="320" cy="429" r="58" stroke="#FFD17A" stroke-width="22"/>
+  <circle cx="1282" cy="429" r="58" stroke="#FFD17A" stroke-width="22"/>
+  <path d="M540 266H613.33L682 411H918L988 266H1060" stroke="#F7F4EF" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M801 411V560" stroke="#F7F4EF" stroke-width="28" stroke-linecap="round"/>
+  <path d="M734 560H868" stroke="#F7F4EF" stroke-width="28" stroke-linecap="round"/>
+  <text x="120" y="132" fill="#F7F4EF" font-family="Arial, sans-serif" font-size="82" font-weight="700">MOVIMIENTO Y RESISTENCIA</text>
+  <text x="120" y="194" fill="#C2CAD9" font-family="Arial, sans-serif" font-size="32">Circuitos guiados, dinamismo visual y experiencia grupal.</text>
+  <defs>
+    <linearGradient id="paint0_linear_24_3" x1="800" y1="0" x2="800" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#141A24"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_24_3" x1="780" y1="323" x2="780" y2="649" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="1" stop-color="#FF6B2C"/>
+    </linearGradient>
+  </defs>
+</svg>

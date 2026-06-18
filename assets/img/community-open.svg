@@ -1,0 +1,23 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="900" fill="#10131A"/>
+  <rect width="1200" height="900" fill="url(#paint0_linear_63_3)"/>
+  <circle cx="284" cy="214" r="160" fill="#2DD4BF" fill-opacity="0.14"/>
+  <circle cx="964" cy="714" r="220" fill="#FF6B2C" fill-opacity="0.14"/>
+  <rect x="136" y="214" width="928" height="462" rx="38" fill="#151A24"/>
+  <rect x="212" y="290" width="170" height="108" rx="28" fill="#FFB06D"/>
+  <rect x="434" y="290" width="170" height="108" rx="28" fill="#2DD4BF"/>
+  <rect x="656" y="290" width="170" height="108" rx="28" fill="#FFD27A"/>
+  <rect x="878" y="290" width="110" height="108" rx="28" fill="#FF6B2C"/>
+  <path d="M240 520H960" stroke="#F5F7FB" stroke-width="24" stroke-linecap="round"/>
+  <circle cx="356" cy="520" r="52" fill="#F5F7FB"/>
+  <circle cx="596" cy="520" r="52" fill="#F5F7FB"/>
+  <circle cx="836" cy="520" r="52" fill="#F5F7FB"/>
+  <text x="126" y="120" fill="#F5F7FB" font-family="Arial, sans-serif" font-size="74" font-weight="700">OPEN DAY Y ACTIVACIONES</text>
+  <text x="126" y="184" fill="#C7CFDD" font-family="Arial, sans-serif" font-size="30">Espacios para captar nuevos miembros y mostrar cultura de comunidad.</text>
+  <defs>
+    <linearGradient id="paint0_linear_63_3" x1="600" y1="0" x2="600" y2="900" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131722"/>
+      <stop offset="1" stop-color="#0C0F15"/>
+    </linearGradient>
+  </defs>
+</svg>

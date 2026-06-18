@@ -1,0 +1,29 @@
+<svg width="1600" height="1000" viewBox="0 0 1600 1000" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="1000" fill="#10131A"/>
+  <rect width="1600" height="1000" fill="url(#paint0_linear_61_1)"/>
+  <circle cx="1298" cy="192" r="240" fill="#FF6B2C" fill-opacity="0.14"/>
+  <circle cx="296" cy="804" r="244" fill="#2DD4BF" fill-opacity="0.14"/>
+  <path d="M0 806L250 682L430 742L646 482L814 560L1068 292L1282 382L1600 168V1000H0V806Z" fill="url(#paint1_linear_61_1)" fill-opacity="0.38"/>
+  <rect x="168" y="168" width="1264" height="580" rx="42" fill="#171C27"/>
+  <rect x="230" y="238" width="1140" height="18" rx="9" fill="#F4F1EC" fill-opacity="0.82"/>
+  <rect x="316" y="212" width="74" height="70" rx="22" fill="#FF6B2C"/>
+  <rect x="1212" y="212" width="74" height="70" rx="22" fill="#2DD4BF"/>
+  <circle cx="486" cy="486" r="82" fill="#F4F1EC"/>
+  <circle cx="796" cy="432" r="98" fill="#FFD27A"/>
+  <circle cx="1110" cy="506" r="86" fill="#F4F1EC"/>
+  <rect x="420" y="570" width="132" height="144" rx="46" fill="#FF6B2C"/>
+  <rect x="724" y="540" width="146" height="176" rx="48" fill="#2DD4BF"/>
+  <rect x="1044" y="586" width="132" height="128" rx="44" fill="#FFB06D"/>
+  <text x="164" y="860" fill="#F5F7FB" font-family="Arial, sans-serif" font-size="86" font-weight="700">BOOTCAMP DE COMUNIDAD</text>
+  <text x="164" y="926" fill="#C7CFDD" font-family="Arial, sans-serif" font-size="34">Eventos que mueven energia, pertenencia y nuevas visitas al gym.</text>
+  <defs>
+    <linearGradient id="paint0_linear_61_1" x1="800" y1="0" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131722"/>
+      <stop offset="1" stop-color="#0C0F15"/>
+    </linearGradient>
+    <linearGradient id="paint1_linear_61_1" x1="800" y1="168" x2="800" y2="1000" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FF6B2C"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+</svg>

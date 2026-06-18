@@ -1,0 +1,25 @@
+<svg width="1600" height="900" viewBox="0 0 1600 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1600" height="900" fill="#0F1116"/>
+  <rect width="1600" height="900" fill="url(#paint0_radial_28_4)"/>
+  <circle cx="800" cy="452" r="246" fill="#FF6B2C" fill-opacity="0.12"/>
+  <circle cx="800" cy="452" r="166" fill="#2DD4BF" fill-opacity="0.12"/>
+  <path d="M180 716C180 678.444 210.444 648 248 648H1352C1389.56 648 1420 678.444 1420 716V900H180V716Z" fill="#141923"/>
+  <path d="M454 516C454 462.98 496.98 420 550 420C603.02 420 646 462.98 646 516V648H454V516Z" fill="#FFD17A"/>
+  <path d="M702 472C702 407.383 754.383 355 819 355C883.617 355 936 407.383 936 472V648H702V472Z" fill="#FF6B2C"/>
+  <path d="M994 530C994 470.905 1041.91 423 1101 423C1160.09 423 1208 470.905 1208 530V648H994V530Z" fill="#2DD4BF"/>
+  <circle cx="550" cy="338" r="54" fill="#F7F4EF"/>
+  <circle cx="819" cy="258" r="64" fill="#F7F4EF"/>
+  <circle cx="1101" cy="345" r="58" fill="#F7F4EF"/>
+  <path d="M256 214H474" stroke="#F7F4EF" stroke-width="22" stroke-linecap="round"/>
+  <path d="M1126 214H1344" stroke="#F7F4EF" stroke-width="22" stroke-linecap="round"/>
+  <rect x="248" y="150" width="132" height="40" rx="20" fill="#FF6B2C"/>
+  <rect x="1220" y="150" width="132" height="40" rx="20" fill="#2DD4BF"/>
+  <text x="120" y="118" fill="#F7F4EF" font-family="Arial, sans-serif" font-size="80" font-weight="700">COMUNIDAD Y ACOMPANAMIENTO</text>
+  <text x="120" y="182" fill="#C2CAD9" font-family="Arial, sans-serif" font-size="32">Un espacio que se siente vivo, guiado y facil de recomendar.</text>
+  <defs>
+    <radialGradient id="paint0_radial_28_4" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 452) rotate(90) scale(500 780)">
+      <stop stop-color="#1A1F2B"/>
+      <stop offset="1" stop-color="#0B0D12"/>
+    </radialGradient>
+  </defs>
+</svg>
